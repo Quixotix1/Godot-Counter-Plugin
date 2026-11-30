@@ -79,5 +79,6 @@
     "methods.py":true,
 },
   "files.eol": "\n",
-  "files.insertFinalNewline": true
+  "files.insertFinalNewline": true,
+  "cmake.sourceDirectory": "C:/Users/joshu/Documents/Godot Projects/Godot-Counter-Plugin/godot-cpp"
 }

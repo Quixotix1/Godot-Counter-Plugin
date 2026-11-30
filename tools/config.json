@@ -1,11 +1,16 @@
 {
-  "pluginName": "plugin_name",
+  "pluginName": "counter_plugin",
   "godotVersion": "4.7",
-  "godotActivePath": "",
-  "savedGodotPaths": [],
+  "godotActivePath": "C:\\Users\\joshu\\Desktop\\Game Engines\\Godot_v4.7.2.exe",
+  "savedGodotPaths": [
+    {
+      "path": "C:\\Users\\joshu\\Desktop\\Game Engines\\Godot_v4.7.2.exe",
+      "version": "4.7.2.stable.official.ed1daf0bf"
+    }
+  ],
   "godotProjectFolder": "",
   "ltoMode": "none",
-  "selectedBuildProfile": "2d_build_profile.json",
+  "selectedBuildProfile": "3d_build_profile.json",
   "extensionApiPath": "godot-cpp/gdextension/extension_api.json",
   "reloadable": true,
   "editorTargetMode": "debug",

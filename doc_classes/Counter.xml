@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<class name="Counter" inherits="RefCounted" api_type="extension" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/godotengine/godot/master/doc/class.xsd">
+	<brief_description>
+		Created by [url=https://github.com/Quixotix1]Josh Geelen[/url].
+		This plugin includes a basic Counter that uses a tick() function and ticked signal to decouple counting.
+	</brief_description>
+	<description>
+	</description>
+	<tutorials>
+	</tutorials>
+	<methods>
+		<method name="get_count" qualifiers="const">
+			<return type="int" />
+			<description>
+			Returns the count of this object.
+			</description>
+		</method>
+		<method name="override_count">
+			<return type="void" />
+			<param index="0" name="value" type="int" />
+			<description>
+			Allows the user to override the count of this object. Note that this should only be used in exceptional circumstances.
+			</description>
+		</method>
+		<method name="set_count">
+			<return type="void" />
+			<param index="0" name="value" type="int" />
+			<description>
+			Allows the user to set the count of this object after it reaches zero.
+			</description>
+		</method>
+		<method name="tick">
+			<return type="bool" />
+			<description>
+			Tick decrements the count of this object and emits the ticked signal if the count is greater than zero.
+			</description>
+		</method>
+	</methods>
+	<signals>
+		<signal name="ticked">
+			<param index="0" name="count_is_zero" type="bool" />
+			<description>
+			Signal that emits when the object is ticked.
+			</description>
+		</signal>
+	</signals>
+</class>
